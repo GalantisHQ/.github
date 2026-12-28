@@ -1,0 +1,29 @@
+name: Something is wrong
+description: The package does something else than its README says.
+body:
+  - type: markdown
+    attributes:
+      value: "This page is public. Never put an API key or somebody's address in it."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: The smallest code or setting that shows it
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: Version of the package, and of what it runs in
+      placeholder: 1.0.0, Node.js 24
+    validations:
+      required: true
+  - type: input
+    id: request
+    attributes:
+      label: Request id
+      description: The header X-Request-Id of our answer, if you have it. We find the call by it.

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Documentation
+    url: https://www.galantis.com/engine/docs
+    about: Guides, the API reference and every error with its fix.
+  - name: Your account, your domain or a message that did not arrive
+    url: https://www.galantis.com/engine/contact
+    about: Write to us. We can look at your project, and an issue is public.
